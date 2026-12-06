@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/pokercfr/__init__.py
+src/pokercfr/cards.py
+src/pokercfr.egg-info/PKG-INFO
+src/pokercfr.egg-info/SOURCES.txt
+src/pokercfr.egg-info/dependency_links.txt
+src/pokercfr.egg-info/requires.txt
+src/pokercfr.egg-info/top_level.txt
+tests/test_cards.py
